@@ -7,10 +7,6 @@ Fuzzy Logic Sharp is an open source library implementing a simple to use fuzzy l
 
 ### [Install via NuGet](https://www.nuget.org/packages/FLS/)
 
-### Contributors
-
-This project is looking for more contributors. If you have any interest in helping feel free to contact me or fork the project. We will make every effort to quickly evaluate and merge pull request that benefit the project.
-
 ### Features
 + Implements Center of Gravity and Middle of Maximum Defuzzification.
 + Implements a verity of membership functions. Including trapezoid, triangle, gaussian, and composite functions.
