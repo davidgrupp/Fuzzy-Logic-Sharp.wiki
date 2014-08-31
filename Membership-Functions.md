@@ -1,4 +1,5 @@
 # Membership Functions
+All membership functions y-values are between 0 and 1. The Min and Max methods return the functions min and max x-values.
 
 ### Trapezoid
 a is the left most x value at 0.
