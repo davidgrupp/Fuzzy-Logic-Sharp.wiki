@@ -47,7 +47,7 @@ public class MyFuzzyEngine : IFuzzyEngine
 ### Adding Custom Defuzzification Type
 
 ```csharp
-public class MoMDefuzzification : IDefuzzification
+public class MyDefuzzification : IDefuzzification
 {
     public Double Defuzzify(List<IMembershipFunction> functions)
     {
