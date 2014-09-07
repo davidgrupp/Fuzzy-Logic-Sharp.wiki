@@ -25,7 +25,7 @@ var func = new RectangeMembershipFunction("name", a, b, c);
 ### Gaussian
 The gaussian membership function uses the following equation: ![](http://i.imgur.com/J8orLKI.jpg)
 
-[View it on wolframealpha](http://www.wolframalpha.com/input/?i=e%5E%28%28-1%2F2%29%28%28x-50%29%2F20%29%5E2%29+for+x+%3D+50+)
+[View it on wolframealpha](http://www.wolframalpha.com/input/?i=e%5E%28%28-1%2F2%29%28%28x-50%29%2F20%29%5E2%29+for+x+%3D+0+to+100+)
 
 ![](http://i.imgur.com/7dBOxcV.jpg?1)
 
