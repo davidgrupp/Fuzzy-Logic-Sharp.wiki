@@ -38,7 +38,7 @@ The generalized bell membership function uses the following equation: ![](http:/
 
 [View it on wolframealpha](http://www.wolframalpha.com/input/?i=1%2F%281%2B%28Abs%28%28x-50%29%2F15%29%29%5E6%29+from+-20+to+100)
 
-![](http://i.imgur.com/D6vwFXr.jpg?1)
+![](http://i.imgur.com/cAFwmmS.jpg?1)
 
 ```csharp
 var func = new BellMembershipFunction("name", a, b, c);
