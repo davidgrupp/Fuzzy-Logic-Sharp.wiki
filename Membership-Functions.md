@@ -15,6 +15,13 @@ var func = new TrapezoidMembershipFunction("name", a, b, c, d);
 var func = new TriangleMembershipFunction("name", a, b, c);
 ```
 
+### Rectangle
+![](http://i.imgur.com/SbOU46X.jpg?1)
+
+```csharp
+var func = new RectangeMembershipFunction("name", a, b, c);
+```
+
 ### Gaussian
 The gaussian membership function uses the following equation: ![](http://i.imgur.com/J8orLKI.jpg)
 
