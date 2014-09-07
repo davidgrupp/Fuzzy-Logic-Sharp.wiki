@@ -47,7 +47,7 @@ var func = new BellMembershipFunction("name", a, b, c);
 ### S-Shaped and Z-Shaped
 The s-shaped and z-shaped membership function uses the following equations: ![](http://i.imgur.com/vgbLZJT.jpg) and ![](http://i.imgur.com/LPZcE2C.jpg)
 
-[View it on wolframealpha](http://www.wolframalpha.com/input/?i=1%2F%281%2B%28Abs%28%28x-50%29%2F15%29%29%5E6%29+from+-20+to+100)
+[View it on wolframealpha](http://www.wolframalpha.com/input/?i=%28%28tanh%28%28x-50%29%2F10%29%29%2B1%29%2F2+from+-10+to+100)
 
 S-Shaped:
 
