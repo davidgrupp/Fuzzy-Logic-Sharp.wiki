@@ -27,7 +27,7 @@ The gaussian membership function uses the following equation: ![](http://i.imgur
 
 [View it on wolframealpha](http://www.wolframalpha.com/input/?i=e%5E%28%28-1%2F2%29%28%28x-50%29%2F20%29%5E2%29+for+x+%3D+0+to+100+)
 
-![](http://i.imgur.com/7dBOxcV.jpg?1)
+![](http://i.imgur.com/gHA0pe5.jpg?1)
 
 ```csharp
 var func = new GaussianMembershipFunction("name", c, tou);
