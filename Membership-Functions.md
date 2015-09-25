@@ -19,7 +19,7 @@ var func = new TriangleMembershipFunction("name", a, b, c);
 ![](http://i.imgur.com/SbOU46X.jpg?1)
 
 ```csharp
-var func = new RectangeMembershipFunction("name", a, b, c);
+var func = new RectangeMembershipFunction("name", a, b);
 ```
 
 ### Gaussian
